@@ -17,10 +17,12 @@ Recent result: automated vulnerability patching for two production OpenShift clu
 
 ## Selected projects
 
+- **[foundry-multiagent-doc-lab](https://github.com/listellodavide/foundry-multiagent-doc-lab)** (Python): workshop labs on multi-agent document review with Microsoft Foundry
 - **[borgrs-backup](https://github.com/listellodavide/borgrs-backup)** (Rust): a deduplicating backup system inspired by Borg, with WebDAV, S3, and SFTP backends
+- **[bookshelves](https://github.com/listellodavide/bookshelves)** (Java): a multi-service bookstore with an API gateway, a resource server, and Kafka producer and consumer services
 - **[cronscheduler](https://github.com/listellodavide/cronscheduler)** (Rust): an async library for cron-style task scheduling, built on Tokio
-- **[reactor-exercises](https://github.com/listellodavide/reactor-exercises)** (Java): reactive programming with Project Reactor, including a cron task scheduler
 - **[listellodavide.github.io](https://github.com/listellodavide/listellodavide.github.io)** (TypeScript): my blog and CV, covering Java, Kubernetes, and architecture design
+- **[reactor-exercises](https://github.com/listellodavide/reactor-exercises)** (Java): reactive programming with Project Reactor, including a cron task scheduler
 
 ## Toolbox
 
